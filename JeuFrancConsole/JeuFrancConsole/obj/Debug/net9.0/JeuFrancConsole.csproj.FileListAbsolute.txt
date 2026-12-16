@@ -13,3 +13,25 @@ C:\Users\anafe\Documents\Cours ESGI 4A RVJV\Godot\FreeGameCore\JeuFrancConsole\J
 C:\Users\anafe\Documents\Cours ESGI 4A RVJV\Godot\FreeGameCore\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.pdb
 C:\Users\anafe\Documents\Cours ESGI 4A RVJV\Godot\FreeGameCore\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.genruntimeconfig.cache
 C:\Users\anafe\Documents\Cours ESGI 4A RVJV\Godot\FreeGameCore\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\ref\JeuFrancConsole.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.exe
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.deps.json
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.runtimeconfig.json
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.pdb
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancCore.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancIA.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancCore.pdb
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancIA.pdb
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.csproj.AssemblyReference.cache
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.AssemblyInfoInputs.cache
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.AssemblyInfo.cs
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.csproj.CoreCompileInputs.cache
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.sourcelink.json
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFranc.55CC5BD3.Up2Date
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\refint\JeuFrancConsole.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.pdb
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\JeuFrancConsole.genruntimeconfig.cache
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\obj\Debug\net9.0\ref\JeuFrancConsole.dll
+C:\Users\irene\Documents\cours\Godot\JeuFranc\JeuFrancConsole\JeuFrancConsole\bin\Debug\net9.0\JeuFrancConsole.runtimeconfig.dev.json

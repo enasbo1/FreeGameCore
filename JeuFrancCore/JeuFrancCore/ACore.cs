@@ -6,11 +6,11 @@ namespace JeuFrancCore;
 public abstract class ACore<TGLogik, TInitParams, TState, TAction> 
     where TGLogik : IGameLogik<TState,TAction>, new()
 {
-    private TState _state;
+    internal TState _state;
     private TAction _action;
     private bool _terminal = false;
     private float _reward = 0f;
-    private readonly TGLogik _logik = new();
+    internal readonly TGLogik _logik = new();
     
     public abstract void SetInitParams(TInitParams initParams);
     

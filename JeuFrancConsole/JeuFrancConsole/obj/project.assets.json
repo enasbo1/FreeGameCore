@@ -1,30 +1,67 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "JeuFrancCore/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "JeuFrancIA": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/JeuFrancCore.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuFrancCore.dll": {}
+        }
+      },
+      "JeuFrancIA/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/JeuFrancIA.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/JeuFrancIA.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "JeuFrancCore/1.0.0": {
+      "type": "project",
+      "path": "../../JeuFrancCore/JeuFrancCore/JeuFrancCore.csproj",
+      "msbuildProject": "../../JeuFrancCore/JeuFrancCore/JeuFrancCore.csproj"
+    },
+    "JeuFrancIA/1.0.0": {
+      "type": "project",
+      "path": "../../JeuFrancCore/JeuFrancIA/JeuFrancIA.csproj",
+      "msbuildProject": "../../JeuFrancCore/JeuFrancIA/JeuFrancIA.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "JeuFrancCore >= 1.0.0"
+    ]
   },
   "packageFolders": {
-    "C:\\Users\\anafe\\.nuget\\packages\\": {},
+    "C:\\Users\\irene\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\anafe\\Documents\\Cours ESGI 4A RVJV\\Godot\\FreeGameCore\\JeuFrancConsole\\JeuFrancConsole\\JeuFrancConsole.csproj",
+      "projectUniqueName": "C:\\Users\\irene\\Documents\\cours\\Godot\\JeuFranc\\JeuFrancConsole\\JeuFrancConsole\\JeuFrancConsole.csproj",
       "projectName": "JeuFrancConsole",
-      "projectPath": "C:\\Users\\anafe\\Documents\\Cours ESGI 4A RVJV\\Godot\\FreeGameCore\\JeuFrancConsole\\JeuFrancConsole\\JeuFrancConsole.csproj",
-      "packagesPath": "C:\\Users\\anafe\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\anafe\\Documents\\Cours ESGI 4A RVJV\\Godot\\FreeGameCore\\JeuFrancConsole\\JeuFrancConsole\\obj\\",
+      "projectPath": "C:\\Users\\irene\\Documents\\cours\\Godot\\JeuFranc\\JeuFrancConsole\\JeuFrancConsole\\JeuFrancConsole.csproj",
+      "packagesPath": "C:\\Users\\irene\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\irene\\Documents\\cours\\Godot\\JeuFranc\\JeuFrancConsole\\JeuFrancConsole\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\anafe\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\irene\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -37,8 +74,13 @@
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\irene\\Documents\\cours\\Godot\\JeuFranc\\JeuFrancCore\\JeuFrancCore\\JeuFrancCore.csproj": {
+              "projectPath": "C:\\Users\\irene\\Documents\\cours\\Godot\\JeuFranc\\JeuFrancCore\\JeuFrancCore\\JeuFrancCore.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -51,10 +93,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "imports": [
           "net461",
@@ -72,7 +115,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

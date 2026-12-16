@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bmxtanq5y0kof"]
+
+[ext_resource type="Script" uid="uid://csl2eoetj3uc7" path="res://Pong.cs" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=2091212864 node_paths=PackedStringArray("Ball", "Bar1", "Bar2", "ScoreLabel")]
+script = ExtResource("1_wtcfe")
+Ball = NodePath("Ball")
+Bar1 = NodePath("Bar1")
+Bar2 = NodePath("Bar2")
+ScoreLabel = NodePath("ScoreLabel")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=774321575]
+zoom = Vector2(0.12, 0.12)
+
+[node name="Ball" type="ColorRect" parent="." unique_id=115604528]
+offset_left = -7.0
+offset_top = -31.0
+offset_right = 33.0
+offset_bottom = 9.0
+color = Color(0.96875, 0.98079693, 1, 1)
+
+[node name="Bar1" type="ColorRect" parent="." unique_id=17935324]
+offset_left = 472.0
+offset_top = 5.0
+offset_right = 512.0
+offset_bottom = 45.0
+color = Color(0.48979175, 0.4979871, 1, 1)
+
+[node name="Bar2" type="ColorRect" parent="." unique_id=43389692]
+offset_left = -506.0
+offset_top = -215.0
+offset_right = -466.0
+offset_bottom = -175.0
+color = Color(1, 0.11744338, 0.34706992, 1)
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1723095848]
+offset_left = -1661.0
+offset_top = -2566.0
+offset_right = -33.0
+offset_bottom = -2116.0
+resize_font_to_fit = true
+minimum_font_size = 20
+maximum_font_size = 300

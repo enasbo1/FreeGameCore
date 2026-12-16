@@ -7,4 +7,8 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\..\JeuFrancCore\JeuFrancCore\JeuFrancCore.csproj" />
+    </ItemGroup>
+
 </Project>

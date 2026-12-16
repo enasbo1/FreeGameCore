@@ -7,14 +7,46 @@
   "targets": {
     ".NETCoreApp,Version=v9.0": {
       "JeuFrancConsole/1.0.0": {
+        "dependencies": {
+          "JeuFrancCore": "1.0.0"
+        },
         "runtime": {
           "JeuFrancConsole.dll": {}
+        }
+      },
+      "JeuFrancCore/1.0.0": {
+        "dependencies": {
+          "JeuFrancIA": "1.0.0"
+        },
+        "runtime": {
+          "JeuFrancCore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "JeuFrancIA/1.0.0": {
+        "runtime": {
+          "JeuFrancIA.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "JeuFrancConsole/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "JeuFrancCore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "JeuFrancIA/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

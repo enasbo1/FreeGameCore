@@ -7,7 +7,7 @@ using GameAction = (bool, bool);
 
 public class GameLogik : IGameLogik<GameState, GameAction>
 {
-    private GameAction _up_down = (false, false);
+    internal GameAction _up_down = (false, false);
     private Vector2 _ballMomentum = Vector2.Zero;
     private Random _rng;
     private static float _playerRatio = 0.1f;
@@ -25,13 +25,16 @@ public class GameLogik : IGameLogik<GameState, GameAction>
     {
         _rng = new Random((int)DateTime.Now.Ticks);
     }
-    internal void Init(float playerSpeed, float ballSpeed, Vector2 fieldSize)
+    internal GameState Init(float playerSpeed, float ballSpeed, Vector2 fieldSize, float playerRatio)
     {
         _fieldSize = fieldSize;
         _playerSpeed = playerSpeed;
-        _initialized = true;
+        _playerRatio = playerRatio;
+        _initialized = true; 
         float r = _rng.NextSingle() * 2.0f; 
         _ballMomentum = FromAngle(r * MathF.PI) * ballSpeed;
+        GameState state = (Vector2.Zero, new Vector2(2.0f-_fieldSize.X, 0), new Vector2(_fieldSize.X-2.0f, 0));
+        return state;
     }
     public (GameState, float, bool) Step(float timeStep, GameAction action, GameState state)
     {
@@ -66,22 +69,21 @@ public class GameLogik : IGameLogik<GameState, GameAction>
             newPos = _ballMomentum * (float)timeStep + state.Item1;
         }
         
-        float i1 = state.Item1.Y + (_up_down.Item1 ? timeStep * _playerSpeed : -timeStep * _playerSpeed);
-        float i2 = state.Item2.Y + (_up_down.Item2 ? timeStep * _playerSpeed : -timeStep * _playerSpeed);
+        float i1 = state.Item2.Y + (_up_down.Item1 ? timeStep * _playerSpeed : -timeStep * _playerSpeed);
+        float i2 = state.Item3.Y + (_up_down.Item2 ? timeStep * _playerSpeed : -timeStep * _playerSpeed);
         
         _up_down = (
             _up_down.Item1 ^
-            (i1 + _fieldSize.Y * _playerRatio < _fieldSize.Y ||
-             i1 - _fieldSize.Y * _playerRatio > 0
+            (i1 + _fieldSize.Y * _playerRatio > _fieldSize.Y ||
+             i1 - _fieldSize.Y * _playerRatio < -_fieldSize.Y
             ),
-            _up_down.Item2 ^
-            (i2 + _fieldSize.Y * _playerRatio < _fieldSize.Y ||
-             i2 - _fieldSize.Y * _playerRatio > 0
-            )
+            ((i2 - (_fieldSize.Y * _playerRatio)) < -_fieldSize.Y) ||
+            (_up_down.Item2 && 
+             ((i2 + (_fieldSize.Y * _playerRatio)) < (_fieldSize.Y))) 
         );
         
-        state.Item2.Y += (_up_down.Item1 ? timeStep : -timeStep);
-        state.Item3.Y += (_up_down.Item2 ? timeStep : -timeStep);
+        state.Item2.Y += (_up_down.Item1 ? timeStep : -timeStep)* _playerSpeed;
+        state.Item3.Y += (_up_down.Item2 ? timeStep : -timeStep)* _playerSpeed;
 
         state.Item1 = newPos;
         return (state, reward, terminal);
